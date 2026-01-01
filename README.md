@@ -19,7 +19,6 @@ For more details,  see the documentation,
 The stable version is available at [CTAN](https://ctan.org/pkg/<PackageNAME>).
 
 ## Usage
-### Stable version
 Just place
 ```latex
   \usepackage{<PackageNAME>}
@@ -51,7 +50,8 @@ This work has the LPPL maintenance status *maintained*.
 The Current Maintainer of this work is Alceu Frigeri
 
 -------------
-## This work consist of the files
+
+### This work consist of the files
 
 * <PackageNAME>.sty
     - the package itself
@@ -62,20 +62,24 @@ The Current Maintainer of this work is Alceu Frigeri
 * <PackageNAME>.bib
 * <PackageNAME>.tex
     - package documentation
+    
 * <PackageNAME>.pdf
     - documentation in PDF format
     
 -------------
 
-## Change log
-* Version 1.0c (this)
-    - using \pkginfograbProvidesExplPackage
+### Change log
+* Version 1.0d (this)
+  - typos, added silence option
+
+* Version 1.0c
+  - using \pkginfograbProvidesExplPackage
 
 * Version 1.0b
-    - requiring {pkginfo} now.
+  - requiring {pkginfo} now.
 
 * Version 1.0a
-    - some typos. added biber template.
+  - some typos. added biber template.
 
 * Version 1.0
     - Initial setup.
