@@ -32,8 +32,6 @@ For bug reports and enhancement suggestions, the preferred way is to use
 [the project's issue page](https://github.com/alceu-frigeri/<PackageNAME>/issues).
 Please be ready to provide an example code showing the bug, if any.
 
-Please do not use the issue page for generic help on how to use the package.
-
 * git: https://github.com/alceu-frigeri/<PackageNAME>
 
 -------------
