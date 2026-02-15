@@ -12,7 +12,7 @@ For more details,  see the documentation,
 --------------
 
 ## Requirements
-* none besides a fairly recent LaTeX distribution as recent as 2022/06/01
+* none besides a fairly recent LaTeX distribution as recent as [2025/06/01](https://ctan.org/pkg/l3kernel)
 (with the new in kernel *\ProcessKeyOptions* and *\NewDocumentCommand*).
 
 ## Installation
@@ -67,11 +67,15 @@ The Current Maintainer of this work is Alceu Frigeri
 -------------
 
 ### Change log
-* Version 1.0d (this)
+
+* Version 1.0e (this)
+  - minimum `kernel` version update
+
+* Version 1.0d
   - typos, added silence option
 
 * Version 1.0c
-  - using \pkginfograbProvidesExplPackage
+  - using `\pkginfograbProvidesExplPackage`
 
 * Version 1.0b
   - requiring {pkginfo} now.
