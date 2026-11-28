@@ -5,15 +5,15 @@ Template for LaTeX packages ...
 
 <PackageDescription>
 
-For more details,  see the documentation,
-[<PackageNAME>.pdf](http://mirrors.ctan.org/macros/latex/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
-[<PackageNAME>.pdf](http://mirrors.ctan.org/graphics/pgf/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
+For more details,  see the 
+[documentation](http://mirrors.ctan.org/macros/latex/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
+[documentation](http://mirrors.ctan.org/graphics/pgf/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
 	
 --------------
 
 ## Requirements
-* none besides a fairly recent LaTeX distribution as recent as [2025/06/01](https://ctan.org/pkg/l3kernel)
-(with the new in kernel *\ProcessKeyOptions* and *\NewDocumentCommand*).
+* none besides a fairly recent LaTeX distribution as recent as [2026/06/01](https://ctan.org/pkg/l3kernel).
+
 
 ## Installation
 The stable version is available at [CTAN](https://ctan.org/pkg/<PackageNAME>).
@@ -24,18 +24,21 @@ Just place
   \usepackage{<PackageNAME>}
 ```
 
-in the preamble and compile away.
+in the preamble, for further details, see the 
+[documentation](http://mirrors.ctan.org/macros/latex/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
+[documentation](http://mirrors.ctan.org/graphics/pgf/contrib/<PackageNAME>/doc/<PackageNAME>.pdf)
 
 ## Contacting Author
 
 For bug reports and enhancement suggestions, the preferred way is to use
-[the project's issue page](https://github.com/alceu-frigeri/<PackageNAME>/issues).
+[the project's issues page](https://github.com/alceu-frigeri/<PackageNAME>/issues).
+
 Please be ready to provide an example code showing the bug, if any.
 
 * git: https://github.com/alceu-frigeri/<PackageNAME>
 
 -------------
-Copyright 2025-present by Alceu Frigeri
+Copyright 2026-present by Alceu Frigeri
 
  This work may be distributed and/or modified under the
  conditions of
@@ -52,23 +55,27 @@ The Current Maintainer of this work is Alceu Frigeri
 ### This work consist of the files
 
 * <PackageNAME>.sty
-    - the package itself
+  - the package itself
 
 * README.md  (this file)
-    - quick introduction
+  - quick introduction
 
 * <PackageNAME>.bib
 * <PackageNAME>.tex
-    - package documentation
+  - package documentation
     
 * <PackageNAME>.pdf
-    - documentation in PDF format
+  - documentation in PDF format
     
 -------------
 
 ### Change log
 
-* Version 1.0e (this)
+* Version 1.0f (this)
+  - minimum `kernel` version update
+  - readme template
+
+* Version 1.0e
   - minimum `kernel` version update
 
 * Version 1.0d
