@@ -12,7 +12,8 @@ For more details,  see the
 --------------
 
 ## Requirements
-* none besides a fairly recent LaTeX distribution as recent as [2026/06/01](https://ctan.org/pkg/l3kernel).
+* none besides a fairly recent LaTeX distribution as recent as 
+[2026/06/01](https://ctan.org/pkg/l3kernel).
 
 
 ## Installation
